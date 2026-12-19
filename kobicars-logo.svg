@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b7cff"/>
+      <stop offset="1" stop-color="#2440e6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="30" fill="url(#g)"/>
+  <path d="M38 30v60" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M84 30L52 60l32 30" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="88" cy="60" r="7" fill="#fff"/>
+  <text x="140" y="80" font-family="Sora, Inter, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-2" fill="#0f1115">Kobi<tspan fill="#2f52ff">Cars</tspan></text>
+</svg>
